@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+.env
+
+# Django
+*.log
+db.sqlite3
+/media/
+/staticfiles/
+
+# Secrets & local settings
+**/local_settings.py
+**/settings_local.py
+
+# IDE
+.vscode/
+.idea/
+
+# Celery
+celerybeat-schedule
+
+# Database (if using SQLite – but you use PostgreSQL, so optional)
+# *.db
+
+# OS
+.DS_Store
+Thumbs.db
